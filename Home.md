@@ -6,3 +6,4 @@ Welcome to the EECS441 Porcupines wiki!
 1. [Getting Started](https://github.com/ethanmorganumich/Porcupines/wiki/1.-Getting-Started)
 2. [Model and Engine](https://github.com/ethanmorganumich/Porcupines/wiki/2.-Model-and-Engine)
 3. [APIs and Controller](https://github.com/ethanmorganumich/Porcupines/wiki/3.-APIs-and-Controller)
+4. [View UI/UX](https://github.com/ethanmorganumich/Porcupines/wiki/4.-View-UI-UX)
