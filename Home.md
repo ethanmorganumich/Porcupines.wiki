@@ -7,3 +7,4 @@ Welcome to the EECS441 Porcupines wiki!
 2. [Model and Engine](https://github.com/ethanmorganumich/Porcupines/wiki/2.-Model-and-Engine)
 3. [APIs and Controller](https://github.com/ethanmorganumich/Porcupines/wiki/3.-APIs-and-Controller)
 4. [View UI/UX](https://github.com/ethanmorganumich/Porcupines/wiki/4.-View-UI-UX)
+5. [Team Roster](https://github.com/ethanmorganumich/Porcupines/wiki/5.-Team-Roster)
